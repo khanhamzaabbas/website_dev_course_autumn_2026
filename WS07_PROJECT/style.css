@@ -56,3 +56,20 @@ img {
         gap: 10px;
     }
 }
+
+.galleria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.galleleria img {
+    width: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galleria img:hover {
+    transform: scale(1.05);
+}
