@@ -83,3 +83,11 @@ label {
     display: block;
     margin-top: 5px;
 }
+
+footer a {
+    color: white;
+}
+
+footer a:hover {
+    color: orange;
+}
