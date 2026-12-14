@@ -73,7 +73,7 @@ img {
     transform: scale(1.05);
 }
 
-format {
+form {
     max-width: 400px;
     margin: 0 auto;
     text-align: left;
@@ -90,4 +90,34 @@ footer a {
 
 footer a:hover {
     color: orange;
+}
+
+.slideshow {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.slideshow img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    scroll-snap-align: start;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .galleria img {
+        width: 100%;
+        height: auto;
+    }
 }
